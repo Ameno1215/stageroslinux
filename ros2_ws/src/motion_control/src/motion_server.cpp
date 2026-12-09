@@ -406,7 +406,7 @@ namespace motion_control
         // Multi-seed IK search
         constexpr int    NUM_ATTEMPTS = 64;
         constexpr double IK_TIMEOUT   = 0.1;
-        const std::vector<double> weights = {1.0, 2.0, 2.0, 4.0, 5.0, 4.0};
+        const std::vector<double> weights = {1.0, 2.0, 3.0, 4.0, 5.0, 4.0};
 
         std::vector<std::pair<double, std::vector<double>>> valid_solutions;
         valid_solutions.reserve(NUM_ATTEMPTS);
